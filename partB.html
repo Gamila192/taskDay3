@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskB</title>
+</head>
+<body>
+
+
+    <script>
+
+        console.log("===== Part B : Numbers & Math =====");
+
+        var number = "45.8";
+        console.log(Number(number));
+
+        var num = 7.6;
+        console.log(Math.round(num));
+        console.log(Math.floor(num));
+        console.log(Math.ceil(num));
+
+        var numbers = [12, 5, 28, 9];
+        console.log(Math.max(numbers));
+        console.log(Math.min(numbers));
+
+        
+        var random = Math.floor(Math.random() * 20) + 1;
+        console.log(random);
+
+        
+        var price = 19.4567;
+        console.log(price.toFixed(2));
+
+        var randomNumbers = [];
+
+        for (var i = 0; i < 5; i++) {
+            randomNumbers.push(Math.floor(Math.random() * 50) + 1);
+        }
+
+        console.log(randomNumbers);
+
+        var max = Math.max(randomNumbers);
+        var min = Math.min(randomNumbers);
+
+        var sum = 0;
+
+        for (var i = 0; i < randomNumbers.length; i++) {
+            sum += randomNumbers[i];
+        }
+
+        var average = (sum / randomNumbers.length).toFixed(2);
+
+        console.log("Largest =", max);
+        console.log("Smallest =", min);
+        console.log("Average =", average);
+
+    </script>
+
+</body>
+</html>

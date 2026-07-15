@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskC</title>
+</head>
+<body>
+
+<script>
+
+
+    for (var i = 1; i <= 20; i++) {
+        console.log(i);
+    }
+
+
+
+    for (var i = 1; i <= 15; i++) {
+        if (i % 2 !== 0) {
+            console.log(i);
+        }
+    }
+
+
+
+
+    var number = 10;
+
+    while (number >= 1) {
+        console.log(number);
+        number--;
+    }
+
+
+
+
+
+    var names = ["Sara", "Omar", "Mona", "Youssef"];
+
+    for (var name of names) {
+        console.log(name);
+    }
+
+
+
+
+    for (let i = 1; i <= 10; i++) {
+
+        if (i === 7) {
+            break;
+        }
+
+        console.log(i);
+    }
+
+
+
+
+    for (let i = 1; i <= 3; i++) {
+
+        for (let j = 1; j <= 3; j++) {
+
+            console.log(i + " * " + j + " = " + (i * j));
+
+        }
+
+    }
+
+
+
+
+
+    for (let i = 1; i <= 30; i++) {
+
+        if (i === 25) {
+            break;
+        }
+
+        if (i % 3 === 0) {
+            continue;
+        }
+
+        console.log(i);
+    }
+
+</script>
+
+</body>
+</html>

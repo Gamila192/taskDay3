@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TakD</title>
+</head>
+<body>
+
+<script>
+
+
+    var word = "HELLO";
+
+    for (var letter of word) {
+        console.log(letter);
+    }
+
+
+
+
+    var numbers = [10, 20, 30, 40];
+    var sum = 0;
+
+    for (var number of numbers) {
+        sum += number;
+    }
+
+    console.log("Sum =", sum);
+
+
+
+
+    var sentence = "JavaScript is amazing and awesome";
+    var count = 0;
+
+    for (var letter of sentence) {
+
+        if (letter === "a" || letter === "A") {
+            count++;
+        }
+
+    }
+
+    console.log("Count =", count);
+
+
+
+
+    var grades = [70, 85, 92, 60, 77, 88];
+
+    for (var grade of grades) {
+
+        if (grade % 2 === 0) {
+            console.log(grade);
+        }
+
+    }
+
+
+
+
+    for (var i = 1; i <= 4; i++) {
+
+        var stars = "";
+
+        for (var j = 1; j <= i; j++) {
+            stars += "* ";
+        }
+
+        console.log(stars);
+
+    }
+
+
+
+
+    var students = ["ahmed", "sara", "omar", "laila", "hassan"];
+    var matched = 0;
+
+    for (var student of students) {
+
+        var upperName = student.toUpperCase();
+
+        if (upperName.startsWith("A") || upperName.startsWith("S")) {
+            console.log(upperName);
+            matched++;
+        }
+
+    }
+
+    console.log("Matched Names =", matched);
+
+</script>
+
+</body>
+</html>
